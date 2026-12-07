@@ -1,4 +1,4 @@
-#!/bin/zsh
+#!/bin/bash
 
 set -eux
 
@@ -19,7 +19,7 @@ function open_app_store {
 function login_check {
   while true; do
     echo -n "$* [Y/n]: (default: n) "
-    read ANS
+    read -r ANS
     case $ANS in
     [Yy]*)
       return 0

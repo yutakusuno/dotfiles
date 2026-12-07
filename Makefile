@@ -18,3 +18,9 @@ brew:
 	@echo "\033[0;34mRun brew.sh\033[0m"
 	@scripts/brew.sh
 	@echo "\033[0;32mDone.\033[0m"
+
+# Install Claude Code plugins
+claude:
+	@echo "\033[0;34mRun claude.sh\033[0m"
+	@scripts/claude.sh
+	@echo "\033[0;32mDone.\033[0m"

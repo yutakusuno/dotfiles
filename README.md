@@ -26,3 +26,9 @@ Install brew packages:
 ```
 make brew
 ```
+
+Install Claude Code plugins:
+
+```
+make claude
+```
